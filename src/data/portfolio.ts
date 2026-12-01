@@ -29,7 +29,7 @@ export const profile = {
   email: "umeshdeshmukh926@gmail.com",
   github: "https://github.com/Umesh042005",
   linkedin: "https://www.linkedin.com/in/umesh-deshmukh2005/",
-  resume: "https://drive.google.com/file/d/1nSFh-bJI2wBIQD_XQSJ1umHsBbJiPdfl/view?usp=sharing",
+  resume: "https://drive.google.com/file/d/1esroJiZlpWYD_N_PRrLgCjTJNupkAGTq/view?usp=sharing",
   leetcode: "https://leetcode.com/u/umeshdeshmukh926/",
   location: "Bengaluru, Karnataka, India",
 };
